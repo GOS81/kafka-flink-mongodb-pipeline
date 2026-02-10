@@ -311,9 +311,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your Profile](https://linkedin.com/in/YOUR_PROFILE)
+**Oleksandr Golubchyk**
+- GitHub: GOS81 (https://github.com/GOS81)
+- LinkedIn: Oleksandr Golubchyk (https://www.linkedin.com/in/oleksandrgolubchyk/)
 
 ## 🙏 Acknowledgments
 
