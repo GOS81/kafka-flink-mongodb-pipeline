@@ -1,0 +1,14 @@
+﻿replicaCount: 1
+
+image:
+  repository: kafka-producer
+  pullPolicy: Never
+  tag: "latest"
+
+resources:
+  requests:
+    memory: "128Mi"
+    cpu: "100m"
+  limits:
+    memory: "256Mi"
+    cpu: "200m"

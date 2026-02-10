@@ -1,0 +1,33 @@
+﻿# Maven
+flink-job/target/
+flink-job/.mvn/
+flink-job/mvnw
+flink-job/mvnw.cmd
+
+# Python
+python-producer/__pycache__/
+python-producer/*.pyc
+python-producer/.pytest_cache/
+python-producer/venv/
+python-producer/.venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Kubernetes secrets (якщо будуть)
+*secret*.yaml
+*.key
+*.pem
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Project notes
+ОписПроекту.docx

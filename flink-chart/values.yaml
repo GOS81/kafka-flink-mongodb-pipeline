@@ -1,0 +1,27 @@
+﻿image:
+  repository: flink
+  tag: "2.1.0-scala_2.12-java11"
+  pullPolicy: IfNotPresent
+
+jobmanager:
+  replicas: 1
+  resources:
+    requests:
+      memory: "1Gi"
+      cpu: "500m"
+    limits:
+      memory: "2Gi"
+      cpu: "1"
+  flinkMemory: "2g"
+
+taskmanager:
+  replicas: 1
+  resources:
+    requests:
+      memory: "1Gi"
+      cpu: "500m"
+    limits:
+      memory: "2Gi"
+      cpu: "1"
+  numberOfTaskSlots: 2
+  flinkMemory: "2g"
